@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🌍 Language Translator</h1>
+        <p class="subtitle">Translate text between different languages</p>
+
+        <div class="language-section">
+
+            <div class="language-box">
+                <label>From Language</label>
+                <select id="sourceLang">
+                    <option value="en">English</option>
+                    <option value="te">Telugu</option>
+                    <option value="hi">Hindi</option>
+                    <option value="ta">Tamil</option>
+                    <option value="kn">Kannada</option>
+                    <option value="ml">Malayalam</option>
+                    <option value="fr">French</option>
+                    <option value="es">Spanish</option>
+                    <option value="de">German</option>
+                    <option value="ja">Japanese</option>
+                    <option value="zh-CN">Chinese</option>
+                    <option value="ar">Arabic</option>
+                </select>
+            </div>
+
+            <button id="swapBtn" class="swap-btn">⇄</button>
+
+            <div class="language-box">
+                <label>To Language</label>
+                <select id="targetLang">
+                    <option value="te">Telugu</option>
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                    <option value="ta">Tamil</option>
+                    <option value="kn">Kannada</option>
+                    <option value="ml">Malayalam</option>
+                    <option value="fr">French</option>
+                    <option value="es">Spanish</option>
+                    <option value="de">German</option>
+                    <option value="ja">Japanese</option>
+                    <option value="zh-CN">Chinese</option>
+                    <option value="ar">Arabic</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="text-section">
+
+            <div class="text-box">
+                <label>Enter Text</label>
+                <textarea id="inputText"
+                    placeholder="Enter text to translate..."></textarea>
+            </div>
+
+            <div class="text-box">
+                <label>Translated Text</label>
+                <textarea id="outputText"
+                    placeholder="Translation will appear here..."
+                    readonly></textarea>
+            </div>
+
+        </div>
+
+        <button id="translateBtn" class="translate-btn">
+            Translate
+        </button>
+
+        <p id="status"></p>
+
+        <div class="extra-buttons">
+            <button id="copyBtn">📋 Copy Translation</button>
+            <button id="speakBtn">🔊 Listen</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
